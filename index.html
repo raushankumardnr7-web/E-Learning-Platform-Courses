@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 LearnHub</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="courses">
+
+            <div class="course-card">
+                <h3>HTML Mastery</h3>
+                <p>Learn HTML from scratch.</p>
+
+                <button onclick="loadCourse(
+            'HTML Mastery',
+            'https://www.youtube.com/embed/qz0aGYrrlhU'
+            )">
+                    Start Course
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>CSS Mastery</h3>
+                <p>Build beautiful websites.</p>
+
+                <button onclick="loadCourse(
+            'CSS Mastery',
+            'https://www.youtube.com/embed/1Rs2ND1ryYc'
+            )">
+                    Start Course
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>JavaScript Basics</h3>
+                <p>Learn modern JavaScript.</p>
+
+                <button onclick="loadCourse(
+            'JavaScript Basics',
+            'https://www.youtube.com/embed/W6NZfCO5SIk'
+            )">
+                    Start Course
+                </button>
+            </div>
+
+        </div>
+
+        <div class="player-section">
+
+            <h2 id="courseTitle">
+                Select a Course
+            </h2>
+
+            <iframe id="videoPlayer" src="" allowfullscreen>
+            </iframe>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <button onclick="completeCourse()">
+                Mark as Completed
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="certificate">
+
+        <h2>🏆 Certificate</h2>
+
+        <p id="certificateText">
+            Complete a course to unlock certificate.
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
